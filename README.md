@@ -28,12 +28,16 @@ Android cần thêm hai bước trên máy bị điều khiển:
 **Điều khiển nhóm:** đánh dấu nhiều thiết bị trong danh sách đã lưu rồi bấm **Điều khiển**. Nhóm có thể gồm cả PC
 lẫn điện thoại. Khi bật **Đồng loạt**, mọi thao tác trên màn hình đang mở được gửi tới tất cả thiết bị đang được đánh dấu.
 
-**Màn hình rộng hơn:** bấm **Ẩn nút** để giấu thanh nút, **Các máy** để giấu hàng máy bên dưới. Tay nắm nhỏ ở mép trên mở
-lại thanh nút. Khi vào toàn màn hình, app tự giấu cả hai.
+**Màn hình rộng hơn:** bấm **Rộng nhất** để thu gọn cả thanh nút và danh sách máy. Tay nắm nhỏ ở mép trên mở lại. Khi vào
+toàn màn hình, app tự thu gọn như vậy. Muốn chỉ thu gọn danh sách máy, bấm nút ngay trên danh sách.
 
 **Truyền file:** bấm **Gửi file** hoặc kéo thả file vào màn hình đang điều khiển; ở chế độ nhóm, file tới mọi thiết bị đang
 chọn. Bấm **Lấy file** để mở hộp chọn file trên thiết bị kia, rồi chọn file muốn lấy. File nhận được nằm trong thư mục
 **Tải xuống > Remote All Device**.
+
+**Nhắn tin:** bấm **Nhắn tin** khi đang kết nối; bên nào cũng nhắn trước được, và gửi được cho cả nhóm. Bấm nút kẹp giấy để gửi ảnh hoặc
+file; ảnh hiện ngay trong khung chat. Tin đi thẳng giữa hai
+máy và chỉ được giữ tới khi đóng app.
 
 **Quét mã QR:** bấm **Mã QR** trên máy muốn điều khiển, rồi bấm **Quét mã QR** trên thiết bị kia.
 
@@ -52,7 +56,7 @@ ngay chỉ báo có bản mới; Android có thể hỏi lại trước khi cài
 ## Giới hạn hiện tại
 
 - Windows: không điều khiển được màn hình khóa, hộp thoại UAC và cửa sổ chạy quyền quản trị (trừ khi app cũng chạy
-  quyền quản trị).
+  quyền quản trị; app báo cho người điều khiển khi gặp trường hợp này).
 - Video trên Windows được nén bằng GPU (Media Foundation). Máy không hỗ trợ hoặc driver lỗi thì tự chuyển sang CPU
   (OpenH264); có thể tắt GPU trong **Cài đặt**.
 - Âm thanh: chỉ nghe thiết bị đang mở trên màn hình. Android cần bản 10 trở lên và quyền ghi âm (ứng dụng không dùng
