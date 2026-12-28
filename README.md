@@ -3,8 +3,6 @@
 Điều khiển từ xa giữa PC Windows và điện thoại Android, theo mọi chiều: PC với PC, PC với điện thoại,
 điện thoại với PC, điện thoại với điện thoại. Một thiết bị có thể điều khiển nhiều thiết bị cùng lúc.
 
-> Bản đầu tiên (0.2.0) đang được chuẩn bị. Các link tải bên dưới có hiệu lực khi bản này được phát hành.
-
 ## Dùng thử trong mạng nội bộ
 
 1. Tải bản mới nhất từ [trang tải](https://github.com/taudomite/remote-all-public/releases/latest):
